@@ -5,7 +5,7 @@
 ### Halo! Kamu baru saja masuk ke *artboard*-ku 👋
 Aku merancang hal yang enak dilihat, lalu mengecek apakah enak juga dipakai.
 
-[![Email](https://img.shields.io/badge/Ajak_kolaborasi-FF7AC6?style=for-the-badge&logo=gmail&logoColor=12123A)](mailto:EMAIL_KAMU)
+[![Email](https://img.shields.io/badge/Ajak_kolaborasi-FF7AC6?style=for-the-badge&logo=gmail&logoColor=12123A)](mailto:ludviepradya1430@gmail.com)
 [![Portofolio](https://img.shields.io/badge/Lihat_portofolio-2437D9?style=for-the-badge&logo=behance&logoColor=white)](LINK_PORTOFOLIO)
 ![Views](https://komarev.com/ghpvc/?username=USERNAME&style=for-the-badge&color=FFD84D&label=pengunjung)
 
