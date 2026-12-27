@@ -1,0 +1,34 @@
+{
+  "username": "Ludvie",
+  "name": "LUDVIE",
+  "primary_role": "Graphic Designer",
+  "secondary_roles": "UI/UX Designer · UX Researcher",
+  "subtitle": "Mahasiswa Informatika · Semester 5",
+  "email": "ludviepradya1430@gmail.com",
+  "portfolio": "https://ludvie.github.io/pwebporto/",
+  "instagram_handle": "@ludviepradya",
+  "instagram_url": "https://instagram.com/ludviepradya",
+  "tools": [
+    { "name": "Figma", "accent": "#F0ABFC" },
+    { "name": "Illustrator", "accent": "#8B5CF6" },
+    { "name": "Photoshop", "accent": "#22D3EE" },
+    { "name": "Canva", "accent": "#C084FC" }
+  ],
+  "stats": {
+    "proyek": null,
+    "desain": null
+  },
+  "skills": [
+    { "name": "Graphic Design", "value": 100, "color": "#F0ABFC" },
+    { "name": "UI/UX Design", "value": 100, "color": "#8B5CF6" },
+    { "name": "UX Research", "value": 100, "color": "#22D3EE" },
+    { "name": "Figma", "value": 100, "color": "#A78BFA" },
+    { "name": "Illustrator", "value": 100, "color": "#E879F9" },
+    { "name": "Photoshop", "value": 100, "color": "#38BDF8" },
+    { "name": "Canva", "value": 100, "color": "#C4B5FD" }
+  ],
+  "footer": {
+    "line": "Let's work together",
+    "handle": "@ludviepradya"
+  }
+}

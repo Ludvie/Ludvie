@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 128" width="900" height="128" role="img" aria-label="Statistics: Proyek, Desain, Repos, Commits">
+  <defs>
+    
+    <linearGradient id="stats-border" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#8B5CF6" stop-opacity="0.55"/>
+      <stop offset="50%" stop-color="#F0ABFC" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#22D3EE" stop-opacity="0.48"/>
+    </linearGradient>
+    <linearGradient id="stats-card-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#141129" stop-opacity="0.72"/>
+      <stop offset="55%" stop-color="#0D0B1C" stop-opacity="0.62"/>
+      <stop offset="100%" stop-color="#0B1324" stop-opacity="0.68"/>
+    </linearGradient>
+    <filter id="stats-soft-glow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <radialGradient id="stats-neb-l" cx="22%" cy="50%" r="34%">
+      <stop offset="0%" stop-color="#8B5CF6" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#07060F" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="stats-neb-r" cx="80%" cy="50%" r="32%">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#07060F" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="stats-num-glow" x="-30%" y="-40%" width="160%" height="180%">
+      <feGaussianBlur stdDeviation="4.5" result="b"/>
+      <feMerge>
+        <feMergeNode in="b"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  <style>
+    .stats-font { font-family: ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+    .star-twinkle { animation: twinkle 5.4s ease-in-out infinite; }
+    .star-twinkle-slow { animation: twinkleSlow 7.5s ease-in-out infinite; }
+    @keyframes twinkle {
+      0%, 100% { opacity: 0.14; }
+      50% { opacity: 0.58; }
+    }
+    @keyframes twinkleSlow {
+      0%, 100% { opacity: 0.10; }
+      50% { opacity: 0.42; }
+    }
+    
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation: none !important;
+        transition: none !important;
+      }
+    }
+  </style>
+  <rect width="900" height="128" fill="#07060F"/>
+  <rect width="900" height="128" fill="url(#stats-neb-l)"/>
+  <rect width="900" height="128" fill="url(#stats-neb-r)"/>
+  <circle class="star-twinkle-slow" cx="43.5" cy="114.6" r="0.70" fill="#C4B5FD" opacity="0.69" style="animation-duration:4.23s;animation-delay:3.10s"/>
+  <circle class="star-twinkle" cx="361.7" cy="54.2" r="1.40" fill="#FFFFFF" opacity="0.32" style="animation-duration:5.38s;animation-delay:4.12s"/>
+  <circle class="star-twinkle" cx="531.5" cy="23.1" r="0.70" fill="#A5F3FC" opacity="0.34" style="animation-duration:3.22s;animation-delay:3.72s"/>
+  <circle class="star-twinkle-slow" cx="374.3" cy="86.2" r="0.70" fill="#E9D5FF" opacity="0.36" style="animation-duration:3.83s;animation-delay:3.53s"/>
+  <circle class="star-twinkle" cx="706.6" cy="85.8" r="1.40" fill="#C4B5FD" opacity="0.53" style="animation-duration:4.21s;animation-delay:5.75s"/>
+  <circle class="star-twinkle" cx="875.7" cy="89.1" r="1.90" fill="#F0ABFC" opacity="0.65" style="animation-duration:6.23s;animation-delay:4.87s"/>
+  <circle class="star-twinkle-slow" cx="615.8" cy="23.8" r="1.40" fill="#F0ABFC" opacity="0.22" style="animation-duration:7.10s;animation-delay:5.29s"/>
+  <circle class="star-twinkle" cx="162.4" cy="115.4" r="0.70" fill="#FFFFFF" opacity="0.63" style="animation-duration:7.18s;animation-delay:5.45s"/>
+  <circle class="star-twinkle" cx="714.6" cy="62.4" r="0.70" fill="#A5F3FC" opacity="0.20" style="animation-duration:6.99s;animation-delay:3.84s"/>
+  <circle class="star-twinkle-slow" cx="220.9" cy="27.9" r="1.00" fill="#FFFFFF" opacity="0.56" style="animation-duration:3.21s;animation-delay:1.94s"/>
+  <circle class="star-twinkle" cx="162.6" cy="30.7" r="1.00" fill="#C4B5FD" opacity="0.64" style="animation-duration:5.72s;animation-delay:1.55s"/>
+  <circle class="star-twinkle" cx="636.2" cy="16.8" r="0.70" fill="#C4B5FD" opacity="0.55" style="animation-duration:3.93s;animation-delay:2.26s"/>
+  <circle class="star-twinkle-slow" cx="445.5" cy="64.0" r="1.00" fill="#C4B5FD" opacity="0.21" style="animation-duration:5.14s;animation-delay:0.90s"/>
+  <circle class="star-twinkle" cx="464.3" cy="82.4" r="1.00" fill="#F0ABFC" opacity="0.20" style="animation-duration:6.84s;animation-delay:2.80s"/>
+  <circle class="star-twinkle" cx="38.1" cy="95.3" r="1.40" fill="#A5F3FC" opacity="0.22" style="animation-duration:5.03s;animation-delay:3.03s"/>
+  <circle class="star-twinkle-slow" cx="154.4" cy="44.3" r="1.00" fill="#A5F3FC" opacity="0.47" style="animation-duration:3.54s;animation-delay:4.12s"/>
+  
+    <g text-anchor="middle" class="stats-font">
+      <text x="148.5" y="62" font-size="38" font-weight="700" letter-spacing="1"
+            fill="#FFFFFF" filter="url(#stats-num-glow)">—</text>
+      <text x="148.5" y="90" font-size="12" font-weight="600" letter-spacing="3"
+            fill="#F0ABFC">PROYEK</text>
+    </g>
+    <g text-anchor="middle" class="stats-font">
+      <text x="349.5" y="62" font-size="38" font-weight="700" letter-spacing="1"
+            fill="#FFFFFF" filter="url(#stats-num-glow)">—</text>
+      <text x="349.5" y="90" font-size="12" font-weight="600" letter-spacing="3"
+            fill="#C4B5FD">DESAIN</text>
+    </g>
+    <g text-anchor="middle" class="stats-font">
+      <text x="550.5" y="62" font-size="38" font-weight="700" letter-spacing="1"
+            fill="#FFFFFF" filter="url(#stats-num-glow)">—</text>
+      <text x="550.5" y="90" font-size="12" font-weight="600" letter-spacing="3"
+            fill="#A78BFA">REPOS</text>
+    </g>
+    <g text-anchor="middle" class="stats-font">
+      <text x="751.5" y="62" font-size="38" font-weight="700" letter-spacing="1"
+            fill="#FFFFFF" filter="url(#stats-num-glow)">—</text>
+      <text x="751.5" y="90" font-size="12" font-weight="600" letter-spacing="3"
+            fill="#22D3EE">COMMITS</text>
+    </g>
+  <line x1="64" y1="124" x2="836" y2="124" stroke="url(#stats-border)" stroke-width="0.7" opacity="0.22"/>
+</svg>

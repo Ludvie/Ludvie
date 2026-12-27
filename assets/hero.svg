@@ -1,0 +1,199 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 316" width="900" height="316" role="img" aria-label="LUDVIE — GRAPHIC DESIGNER">
+  <defs>
+    
+    <linearGradient id="hero-border" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#8B5CF6" stop-opacity="0.55"/>
+      <stop offset="50%" stop-color="#F0ABFC" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#22D3EE" stop-opacity="0.48"/>
+    </linearGradient>
+    <linearGradient id="hero-card-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#141129" stop-opacity="0.72"/>
+      <stop offset="55%" stop-color="#0D0B1C" stop-opacity="0.62"/>
+      <stop offset="100%" stop-color="#0B1324" stop-opacity="0.68"/>
+    </linearGradient>
+    <filter id="hero-soft-glow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="hero-grain" x="0%" y="0%" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.82" numOctaves="3" stitchTiles="stitch" result="noise"/>
+      <feColorMatrix type="matrix" values="0 0 0 0 0.9  0 0 0 0 0.86  0 0 0 0 1  0 0 0 0.045 0" in="noise" result="grain"/>
+    </filter>
+    <radialGradient id="hero-nebula-lav" cx="28%" cy="46%" r="48%">
+      <stop offset="0%" stop-color="#8B5CF6" stop-opacity="0.46"/>
+      <stop offset="45%" stop-color="#8B5CF6" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#07060F" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="hero-nebula-teal" cx="76%" cy="54%" r="42%">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.30"/>
+      <stop offset="50%" stop-color="#22D3EE" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#07060F" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="hero-nebula-pink" cx="56%" cy="24%" r="36%">
+      <stop offset="0%" stop-color="#F0ABFC" stop-opacity="0.22"/>
+      <stop offset="55%" stop-color="#F0ABFC" stop-opacity="0.05"/>
+      <stop offset="100%" stop-color="#07060F" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="hero-name-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="52%" stop-color="#F5F3FF"/>
+      <stop offset="100%" stop-color="#C4B5FD"/>
+    </linearGradient>
+    <linearGradient id="hero-shoot" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="70%" stop-color="#F0ABFC" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.95"/>
+    </linearGradient>
+    <filter id="hero-title-glow" x="-30%" y="-60%" width="160%" height="220%">
+      <feGaussianBlur stdDeviation="11" result="b1"/>
+      <feGaussianBlur stdDeviation="3.5" result="b2"/>
+      <feMerge>
+        <feMergeNode in="b1"/>
+        <feMergeNode in="b2"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <clipPath id="hero-clip">
+      <rect width="900" height="316" rx="20"/>
+    </clipPath>
+  </defs>
+  <style>
+    .hero-font { font-family: ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+    .star-twinkle { animation: twinkle 4.5s ease-in-out infinite; }
+    .star-twinkle-slow { animation: twinkleSlow 6.8s ease-in-out infinite; }
+    .shoot-1 { animation: shootA 9.5s ease-in-out infinite; opacity: 0; }
+    .shoot-2 { animation: shootB 13.5s ease-in-out 4.5s infinite; opacity: 0; }
+    .orbit-drift { animation: orbitFloat 14s ease-in-out infinite; transform-origin: 450px 158px; }
+    @keyframes twinkle {
+      0%, 100% { opacity: 0.22; }
+      50% { opacity: 0.92; }
+    }
+    @keyframes twinkleSlow {
+      0%, 100% { opacity: 0.14; }
+      48% { opacity: 0.68; }
+    }
+    @keyframes shootA {
+      0%, 74% { opacity: 0; transform: translate(-80px, -28px); }
+      78% { opacity: 0.9; }
+      88% { opacity: 0; transform: translate(230px, 78px); }
+      100% { opacity: 0; transform: translate(230px, 78px); }
+    }
+    @keyframes shootB {
+      0%, 78% { opacity: 0; transform: translate(-60px, -20px); }
+      82% { opacity: 0.75; }
+      92% { opacity: 0; transform: translate(190px, 64px); }
+      100% { opacity: 0; transform: translate(190px, 64px); }
+    }
+    @keyframes orbitFloat {
+      0%, 100% { opacity: 0.26; transform: rotate(0deg); }
+      50% { opacity: 0.42; transform: rotate(1.2deg); }
+    }
+    
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation: none !important;
+        transition: none !important;
+      }
+    }
+  </style>
+
+  <g clip-path="url(#hero-clip)">
+    <rect width="900" height="316" fill="#07060F"/>
+    <rect width="900" height="316" fill="url(#hero-nebula-lav)"/>
+    <rect width="900" height="316" fill="url(#hero-nebula-teal)"/>
+    <rect width="900" height="316" fill="url(#hero-nebula-pink)"/>
+
+    <!-- Subtle orbital ellipses -->
+    <g class="orbit-drift" fill="none">
+      <ellipse cx="450" cy="158" rx="355" ry="96" stroke="#8B5CF6" stroke-opacity="0.22" stroke-width="0.9" transform="rotate(-5 450 158)"/>
+      <ellipse cx="450" cy="160" rx="280" ry="72" stroke="#22D3EE" stroke-opacity="0.16" stroke-width="0.8" stroke-dasharray="3 8" transform="rotate(6 450 160)"/>
+    </g>
+
+    <!-- Twinkling starfield -->
+    <circle class="star-twinkle-slow" cx="520.4" cy="67.6" r="1.90" fill="#F0ABFC" opacity="0.43" style="animation-duration:5.85s;animation-delay:1.29s"/>
+  <circle class="star-twinkle" cx="208.4" cy="95.4" r="1.00" fill="#E9D5FF" opacity="0.36" style="animation-duration:4.95s;animation-delay:1.53s"/>
+  <circle class="star-twinkle" cx="155.8" cy="141.8" r="1.00" fill="#E9D5FF" opacity="0.43" style="animation-duration:4.50s;animation-delay:3.82s"/>
+  <circle class="star-twinkle-slow" cx="366.6" cy="71.6" r="0.70" fill="#F0ABFC" opacity="0.29" style="animation-duration:5.81s;animation-delay:3.75s"/>
+  <circle class="star-twinkle" cx="301.2" cy="264.2" r="0.70" fill="#A5F3FC" opacity="0.30" style="animation-duration:3.51s;animation-delay:4.47s"/>
+  <circle class="star-twinkle" cx="379.2" cy="268.1" r="0.70" fill="#FFFFFF" opacity="0.37" style="animation-duration:3.29s;animation-delay:4.23s"/>
+  <circle class="star-twinkle-slow" cx="24.2" cy="177.1" r="0.70" fill="#FFFFFF" opacity="0.41" style="animation-duration:4.31s;animation-delay:4.58s"/>
+  <circle class="star-twinkle" cx="367.3" cy="303.3" r="1.40" fill="#C4B5FD" opacity="0.44" style="animation-duration:5.19s;animation-delay:5.26s"/>
+  <circle class="star-twinkle" cx="286.2" cy="267.5" r="1.00" fill="#FFFFFF" opacity="0.69" style="animation-duration:3.46s;animation-delay:3.45s"/>
+  <circle class="star-twinkle-slow" cx="479.7" cy="217.8" r="0.70" fill="#FFFFFF" opacity="0.54" style="animation-duration:5.64s;animation-delay:3.63s"/>
+  <circle class="star-twinkle" cx="415.8" cy="198.7" r="1.00" fill="#E9D5FF" opacity="0.58" style="animation-duration:6.77s;animation-delay:2.68s"/>
+  <circle class="star-twinkle" cx="788.1" cy="51.3" r="1.90" fill="#F0ABFC" opacity="0.36" style="animation-duration:3.47s;animation-delay:3.29s"/>
+  <circle class="star-twinkle-slow" cx="614.2" cy="113.7" r="0.70" fill="#F0ABFC" opacity="0.55" style="animation-duration:4.51s;animation-delay:1.68s"/>
+  <circle class="star-twinkle" cx="149.7" cy="148.0" r="0.70" fill="#C4B5FD" opacity="0.71" style="animation-duration:6.80s;animation-delay:1.91s"/>
+  <circle class="star-twinkle" cx="99.0" cy="203.4" r="1.40" fill="#FFFFFF" opacity="0.19" style="animation-duration:4.78s;animation-delay:3.68s"/>
+  <circle class="star-twinkle-slow" cx="585.4" cy="23.2" r="0.70" fill="#F0ABFC" opacity="0.43" style="animation-duration:3.98s;animation-delay:3.56s"/>
+  <circle class="star-twinkle" cx="289.7" cy="15.5" r="0.70" fill="#F0ABFC" opacity="0.55" style="animation-duration:6.78s;animation-delay:2.40s"/>
+  <circle class="star-twinkle" cx="63.2" cy="75.2" r="0.70" fill="#E9D5FF" opacity="0.54" style="animation-duration:3.78s;animation-delay:0.73s"/>
+  <circle class="star-twinkle-slow" cx="36.6" cy="264.6" r="0.70" fill="#F0ABFC" opacity="0.46" style="animation-duration:5.71s;animation-delay:1.25s"/>
+  <circle class="star-twinkle" cx="413.9" cy="174.6" r="0.70" fill="#F0ABFC" opacity="0.58" style="animation-duration:4.16s;animation-delay:2.61s"/>
+  <circle class="star-twinkle" cx="410.9" cy="97.9" r="0.70" fill="#FFFFFF" opacity="0.49" style="animation-duration:4.57s;animation-delay:5.27s"/>
+  <circle class="star-twinkle-slow" cx="396.6" cy="25.3" r="1.00" fill="#E9D5FF" opacity="0.69" style="animation-duration:6.29s;animation-delay:2.79s"/>
+  <circle class="star-twinkle" cx="869.7" cy="282.9" r="0.70" fill="#A5F3FC" opacity="0.68" style="animation-duration:5.87s;animation-delay:4.62s"/>
+  <circle class="star-twinkle" cx="844.4" cy="154.3" r="1.40" fill="#FFFFFF" opacity="0.20" style="animation-duration:6.68s;animation-delay:3.63s"/>
+  <circle class="star-twinkle-slow" cx="121.2" cy="35.5" r="1.00" fill="#A5F3FC" opacity="0.36" style="animation-duration:6.12s;animation-delay:0.88s"/>
+  <circle class="star-twinkle" cx="635.4" cy="133.5" r="0.70" fill="#E9D5FF" opacity="0.37" style="animation-duration:5.78s;animation-delay:3.19s"/>
+  <circle class="star-twinkle" cx="867.8" cy="227.1" r="1.00" fill="#E9D5FF" opacity="0.57" style="animation-duration:5.55s;animation-delay:3.99s"/>
+  <circle class="star-twinkle-slow" cx="797.4" cy="142.8" r="0.70" fill="#E9D5FF" opacity="0.66" style="animation-duration:6.97s;animation-delay:4.77s"/>
+  <circle class="star-twinkle" cx="609.2" cy="270.6" r="0.70" fill="#C4B5FD" opacity="0.68" style="animation-duration:4.53s;animation-delay:5.59s"/>
+  <circle class="star-twinkle" cx="800.5" cy="180.8" r="1.00" fill="#E9D5FF" opacity="0.24" style="animation-duration:7.15s;animation-delay:2.69s"/>
+  <circle class="star-twinkle-slow" cx="511.4" cy="268.5" r="1.00" fill="#FFFFFF" opacity="0.72" style="animation-duration:4.81s;animation-delay:0.80s"/>
+  <circle class="star-twinkle" cx="67.7" cy="95.3" r="1.00" fill="#FFFFFF" opacity="0.34" style="animation-duration:4.14s;animation-delay:4.34s"/>
+  <circle class="star-twinkle" cx="353.1" cy="175.3" r="0.70" fill="#F0ABFC" opacity="0.56" style="animation-duration:4.16s;animation-delay:2.34s"/>
+  <circle class="star-twinkle-slow" cx="225.6" cy="82.0" r="0.70" fill="#C4B5FD" opacity="0.27" style="animation-duration:4.96s;animation-delay:5.55s"/>
+  <circle class="star-twinkle" cx="783.2" cy="234.3" r="1.00" fill="#E9D5FF" opacity="0.36" style="animation-duration:3.35s;animation-delay:1.87s"/>
+  <circle class="star-twinkle" cx="245.2" cy="233.8" r="0.70" fill="#F0ABFC" opacity="0.50" style="animation-duration:5.85s;animation-delay:3.86s"/>
+  <circle class="star-twinkle-slow" cx="608.2" cy="119.3" r="1.40" fill="#A5F3FC" opacity="0.51" style="animation-duration:7.12s;animation-delay:5.10s"/>
+  <circle class="star-twinkle" cx="64.2" cy="208.8" r="0.70" fill="#FFFFFF" opacity="0.38" style="animation-duration:6.62s;animation-delay:0.27s"/>
+  <circle class="star-twinkle" cx="837.6" cy="22.9" r="0.70" fill="#FFFFFF" opacity="0.39" style="animation-duration:5.16s;animation-delay:2.35s"/>
+  <circle class="star-twinkle-slow" cx="106.5" cy="227.3" r="0.70" fill="#A5F3FC" opacity="0.33" style="animation-duration:7.08s;animation-delay:4.37s"/>
+  <circle class="star-twinkle" cx="610.0" cy="94.2" r="0.70" fill="#E9D5FF" opacity="0.46" style="animation-duration:5.15s;animation-delay:5.52s"/>
+  <circle class="star-twinkle" cx="381.0" cy="264.2" r="0.70" fill="#C4B5FD" opacity="0.24" style="animation-duration:6.03s;animation-delay:4.51s"/>
+  <circle class="star-twinkle-slow" cx="441.2" cy="145.2" r="0.70" fill="#F0ABFC" opacity="0.25" style="animation-duration:6.98s;animation-delay:1.46s"/>
+  <circle class="star-twinkle" cx="134.4" cy="141.0" r="0.70" fill="#FFFFFF" opacity="0.52" style="animation-duration:5.13s;animation-delay:5.98s"/>
+  <circle class="star-twinkle" cx="69.2" cy="210.4" r="0.70" fill="#F0ABFC" opacity="0.63" style="animation-duration:3.86s;animation-delay:0.46s"/>
+  <circle class="star-twinkle-slow" cx="696.7" cy="266.4" r="1.40" fill="#C4B5FD" opacity="0.46" style="animation-duration:7.03s;animation-delay:4.44s"/>
+
+    <!-- Subtle shooting stars -->
+    <g class="shoot-1">
+      <line x1="160" y1="42" x2="255" y2="74" stroke="url(#hero-shoot)" stroke-width="1.6" stroke-linecap="round"/>
+      <circle cx="255" cy="74" r="2" fill="#FFFFFF"/>
+    </g>
+    <g class="shoot-2">
+      <line x1="560" y1="36" x2="640" y2="63" stroke="url(#hero-shoot)" stroke-width="1.2" stroke-linecap="round"/>
+      <circle cx="640" cy="63" r="1.5" fill="#F0ABFC"/>
+    </g>
+
+    <!-- Fine corner frame brackets -->
+    <g stroke="url(#hero-border)" stroke-width="1.4" stroke-linecap="round" fill="none" opacity="0.85">
+      <path d="M 28 46 L 28 28 L 46 28"/>
+      <path d="M 854 28 L 872 28 L 872 46"/>
+      <path d="M 28 270 L 28 288 L 46 288"/>
+      <path d="M 854 288 L 872 288 L 872 270"/>
+    </g>
+
+    <!-- Four-point dreamy sparkle accents -->
+    <g fill="#F0ABFC" opacity="0.72">
+      <path d="M 218 88 L 220 96 L 228 98 L 220 100 L 218 108 L 216 100 L 208 98 L 216 96 Z" class="star-twinkle"/>
+      <path d="M 692 204 L 693.5 210 L 699.5 211.5 L 693.5 213 L 692 219 L 690.5 213 L 684.5 211.5 L 690.5 210 Z" fill="#22D3EE" class="star-twinkle-slow"/>
+    </g>
+
+    <!-- Center typography -->
+    <g text-anchor="middle" class="hero-font">
+      <text x="450" y="138" font-size="68" font-weight="700" letter-spacing="18" fill="url(#hero-name-grad)" filter="url(#hero-title-glow)">LUDVIE</text>
+      <text x="450" y="184" font-size="16" font-weight="600" letter-spacing="7.5" fill="#DDD6FE">GRAPHIC DESIGNER</text>
+      <line x1="398" y1="204" x2="502" y2="204" stroke="url(#hero-border)" stroke-width="1" opacity="0.7"/>
+      <text x="450" y="230" font-size="13.5" font-weight="500" letter-spacing="3.5" fill="#F0ABFC" opacity="0.88">UI/UX DESIGNER · UX RESEARCHER</text>
+      <text x="450" y="256" font-size="12" font-weight="400" letter-spacing="3" fill="#94A3B8">MAHASISWA INFORMATIKA · SEMESTER 5</text>
+    </g>
+
+    <!-- Ultra-subtle cosmic grain overlay -->
+    <rect width="900" height="316" filter="url(#hero-grain)" opacity="0.55" pointer-events="none"/>
+  </g>
+</svg>

@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 194" width="900" height="194" role="img" aria-label="Skill Analytics">
+  <defs>
+    
+    <linearGradient id="skills-border" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#8B5CF6" stop-opacity="0.55"/>
+      <stop offset="50%" stop-color="#F0ABFC" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#22D3EE" stop-opacity="0.48"/>
+    </linearGradient>
+    <linearGradient id="skills-card-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#141129" stop-opacity="0.72"/>
+      <stop offset="55%" stop-color="#0D0B1C" stop-opacity="0.62"/>
+      <stop offset="100%" stop-color="#0B1324" stop-opacity="0.68"/>
+    </linearGradient>
+    <filter id="skills-soft-glow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <radialGradient id="skills-neb" cx="85%" cy="22%" r="45%">
+      <stop offset="0%" stop-color="#8B5CF6" stop-opacity="0.22"/>
+      <stop offset="60%" stop-color="#F0ABFC" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#07060F" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="skills-bar-glow" x="-5%" y="-120%" width="110%" height="340%">
+      <feGaussianBlur stdDeviation="4" result="b"/>
+      <feMerge>
+        <feMergeNode in="b"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  <style>
+    .skills-font { font-family: ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+    .seg-bar { animation: barPulse 6s ease-in-out infinite; }
+    @keyframes barPulse {
+      0%, 100% { opacity: 0.88; }
+      50% { opacity: 1; }
+    }
+    
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation: none !important;
+        transition: none !important;
+      }
+    }
+  </style>
+  <rect width="900" height="194" fill="#07060F"/>
+  <rect x="34" y="18" width="832" height="158" rx="18"
+        fill="url(#skills-card-bg)" stroke="url(#skills-border)" stroke-width="1"/>
+  <rect x="34" y="18" width="832" height="158" rx="18" fill="url(#skills-neb)"/>
+
+  <text x="66" y="50" font-size="12.5" font-weight="600" letter-spacing="3.2" fill="#CBD5E1" class="skills-font">SKILL ANALYTICS</text>
+
+  <!-- Track background -->
+  <rect x="66" y="70" width="768" height="12" rx="6" fill="#1E1B36" opacity="0.7"/>
+  <!-- Segmented colored bar -->
+  <g filter="url(#skills-bar-glow)">
+    <rect x="66.00" y="70" width="106.29" height="12" rx="5" fill="#F0ABFC" class="seg-bar" style="animation-delay:0.00s"/><rect x="176.29" y="70" width="106.29" height="12" rx="5" fill="#8B5CF6" class="seg-bar" style="animation-delay:0.08s"/><rect x="286.57" y="70" width="106.29" height="12" rx="5" fill="#22D3EE" class="seg-bar" style="animation-delay:0.16s"/><rect x="396.86" y="70" width="106.29" height="12" rx="5" fill="#A78BFA" class="seg-bar" style="animation-delay:0.24s"/><rect x="507.14" y="70" width="106.29" height="12" rx="5" fill="#E879F9" class="seg-bar" style="animation-delay:0.32s"/><rect x="617.43" y="70" width="106.29" height="12" rx="5" fill="#38BDF8" class="seg-bar" style="animation-delay:0.40s"/><rect x="727.71" y="70" width="106.29" height="12" rx="5" fill="#C4B5FD" class="seg-bar" style="animation-delay:0.48s"/>
+  </g>
+
+  <!-- Legend -->
+  
+      <g class="skills-font">
+        <circle cx="71.0" cy="108.0" r="4.2" fill="#F0ABFC"/>
+        <text x="83.0" y="112.0" font-size="13.5" font-weight="500" fill="#E2E8F0">Graphic Design</text>
+        <text x="236.0" y="112.0" text-anchor="end" font-size="12.5" font-weight="500" fill="#94A3B8">100%</text>
+      </g>
+      <g class="skills-font">
+        <circle cx="263.0" cy="108.0" r="4.2" fill="#8B5CF6"/>
+        <text x="275.0" y="112.0" font-size="13.5" font-weight="500" fill="#E2E8F0">UI/UX Design</text>
+        <text x="428.0" y="112.0" text-anchor="end" font-size="12.5" font-weight="500" fill="#94A3B8">100%</text>
+      </g>
+      <g class="skills-font">
+        <circle cx="455.0" cy="108.0" r="4.2" fill="#22D3EE"/>
+        <text x="467.0" y="112.0" font-size="13.5" font-weight="500" fill="#E2E8F0">UX Research</text>
+        <text x="620.0" y="112.0" text-anchor="end" font-size="12.5" font-weight="500" fill="#94A3B8">100%</text>
+      </g>
+      <g class="skills-font">
+        <circle cx="647.0" cy="108.0" r="4.2" fill="#A78BFA"/>
+        <text x="659.0" y="112.0" font-size="13.5" font-weight="500" fill="#E2E8F0">Figma</text>
+        <text x="812.0" y="112.0" text-anchor="end" font-size="12.5" font-weight="500" fill="#94A3B8">100%</text>
+      </g>
+      <g class="skills-font">
+        <circle cx="71.0" cy="142.0" r="4.2" fill="#E879F9"/>
+        <text x="83.0" y="146.0" font-size="13.5" font-weight="500" fill="#E2E8F0">Illustrator</text>
+        <text x="236.0" y="146.0" text-anchor="end" font-size="12.5" font-weight="500" fill="#94A3B8">100%</text>
+      </g>
+      <g class="skills-font">
+        <circle cx="263.0" cy="142.0" r="4.2" fill="#38BDF8"/>
+        <text x="275.0" y="146.0" font-size="13.5" font-weight="500" fill="#E2E8F0">Photoshop</text>
+        <text x="428.0" y="146.0" text-anchor="end" font-size="12.5" font-weight="500" fill="#94A3B8">100%</text>
+      </g>
+      <g class="skills-font">
+        <circle cx="455.0" cy="142.0" r="4.2" fill="#C4B5FD"/>
+        <text x="467.0" y="146.0" font-size="13.5" font-weight="500" fill="#E2E8F0">Canva</text>
+        <text x="620.0" y="146.0" text-anchor="end" font-size="12.5" font-weight="500" fill="#94A3B8">100%</text>
+      </g>
+</svg>
