@@ -88,13 +88,13 @@
     </g>
     <g text-anchor="middle" class="stats-font">
       <text x="550.5" y="62" font-size="38" font-weight="700" letter-spacing="1"
-            fill="#FFFFFF" filter="url(#stats-num-glow)">22</text>
+            fill="#FFFFFF" filter="url(#stats-num-glow)">23</text>
       <text x="550.5" y="90" font-size="12" font-weight="600" letter-spacing="3"
             fill="#A78BFA">REPOS</text>
     </g>
     <g text-anchor="middle" class="stats-font">
       <text x="751.5" y="62" font-size="38" font-weight="700" letter-spacing="1"
-            fill="#FFFFFF" filter="url(#stats-num-glow)">106</text>
+            fill="#FFFFFF" filter="url(#stats-num-glow)">113</text>
       <text x="751.5" y="90" font-size="12" font-weight="600" letter-spacing="3"
             fill="#22D3EE">COMMITS</text>
     </g>
