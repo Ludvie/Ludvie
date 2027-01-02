@@ -2063,6 +2063,11 @@
           "date": "2027-01-01",
           "contributionCount": 3,
           "contributionLevel": "FIRST_QUARTILE"
+        },
+        {
+          "date": "2027-01-02",
+          "contributionCount": 0,
+          "contributionLevel": "NONE"
         }
       ]
     }
